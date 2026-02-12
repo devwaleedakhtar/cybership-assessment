@@ -1,0 +1,8 @@
+{
+  "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.test-token",
+  "token_type": "Bearer",
+  "issued_at": "1700000000000",
+  "client_id": "test-client-id",
+  "expires_in": "14399",
+  "status": "approved"
+}
